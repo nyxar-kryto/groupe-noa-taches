@@ -20,3 +20,4 @@ ul.appendChild(li);
 champ.value = "";
 mettreAJourCompteur();
 }
+bouton.addEventListener("click", ajouterTache);
